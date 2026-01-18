@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Consulta+</string>
+
+    <!-- Comuni -->
+    <string name="common_back">Indietro</string>
+    <string name="common_confirm">Conferma</string>
+    <string name="common_cancel">Annulla</string>
+
+    <!-- Home -->
+    <string name="home_title">Consulta+</string>
+    <string name="home_welcome">Benvenuto su Consulta+</string>
+    <string name="home_book">Prenota visita</string>
+    <string name="home_my_appointments">Le mie visite</string>
+    <string name="home_logout">Esci</string>
+    <string name="home_profile_cd">Profilo</string>
+
+    <!-- Login -->
+    <string name="login_title">Consulta+</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_button">Accedi</string>
+    <string name="login_register_button">Crea account</string>
+
+    <!-- Visite -->
+    <string name="consultas_title">Le mie visite</string>
+    <string name="consultas_remarcar">Ripianifica visita</string>
+    <string name="consultas_nova_data">Nuova data</string>
+    <string name="consultas_nova_hora">Nuovo orario</string>
+
+    <!-- Prenota visita -->
+    <string name="marcar_title">Prenota visita</string>
+    <string name="marcar_back">Indietro</string>
+    <string name="marcar_especialidade">Specialità</string>
+    <string name="marcar_medico">Medico</string>
+    <string name="marcar_medico_placeholder">Seleziona prima la specialità</string>
+    <string name="marcar_local">Struttura</string>
+    <string name="marcar_data_label">Data (dd/MM/aaaa)</string>
+    <string name="marcar_data_placeholder">Es: 25/12/2025</string>
+    <string name="marcar_hora_label">Ora (HH:mm)</string>
+    <string name="marcar_hora_placeholder">Es: 14:30</string>
+    <string name="marcar_confirmar">Conferma visita</string>
+
+    <string name="marcar_erro_especialidade">Seleziona una specialità</string>
+    <string name="marcar_erro_medico">Seleziona un medico</string>
+    <string name="marcar_erro_local">Seleziona la struttura della visita</string>
+    <string name="marcar_erro_data">Inserisci una data valida (dd/MM/aaaa)</string>
+    <string name="marcar_erro_hora">Inserisci un orario valido (HH:mm)</string>
+
+    <string name="marcar_success_title">Visita prenotata</string>
+    <string name="marcar_success_message">
+        Visita prenotata con successo.&#x0a;Puoi vederla in &quot;Le mie visite&quot;.
+    </string>
+    <string name="marcar_success_back">Torna al menu</string>
+
+    <!-- Profilo -->
+    <string name="profile_title">Profilo</string>
+    <string name="profile_account_title">Impostazioni account</string>
+    <string name="profile_section_account">Account</string>
+    <string name="profile_section_appearance">Aspetto</string>
+    <string name="profile_section_notifications">Notifiche</string>
+    <string name="profile_section_sensors">Sensori</string>
+    <string name="profile_logged_in">Utente autenticato: %1$s</string>
+    <string name="profile_yes">Sì</string>
+    <string name="profile_no">No</string>
+    <string name="profile_dark_mode">Tema scuro</string>
+    <string name="profile_dark_mode_desc">Passa tra tema chiaro e scuro</string>
+    <string name="profile_notifications">Ricevere notifiche</string>
+    <string name="profile_notifications_desc">Avvisi e promemoria delle visite</string>
+    <string name="profile_sensors">Usare i sensori del dispositivo</string>
+    <string name="profile_sensors_desc">Posizione, attività, ecc.</string>
+
+    <!-- Lingua -->
+    <string name="profile_section_language">Lingua</string>
+    <string name="profile_language_label">Lingua dellapp</string>
+
+    <string name="lang_portuguese">Portoghese</string>
+    <string name="lang_english">Inglese</string>
+    <string name="lang_spanish">Spagnolo</string>
+    <string name="lang_german">Tedesco</string>
+    <string name="lang_italian">Italiano</string>
+    <string name="lang_russian">Russo</string>
+
+    <!-- Role selection -->
+    <string name="role_title">Accedi come</string>
+    <string name="role_patient">Paziente</string>
+    <string name="role_doctor">Medico</string>
+    <string name="role_staff">Personale</string>
+</resources>

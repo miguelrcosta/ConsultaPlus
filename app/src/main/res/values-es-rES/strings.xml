@@ -1,0 +1,116 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Consulta+</string>
+
+    <!-- Comunes -->
+    <string name="common_back">Volver</string>
+    <string name="common_confirm">Confirmar</string>
+    <string name="common_cancel">Cancelar</string>
+
+    <!-- Inicio -->
+    <string name="home_title">Consulta+</string>
+    <string name="home_welcome">Bienvenido a Consulta+</string>
+    <string name="home_book">Reservar cita</string>
+    <string name="home_my_appointments">Mis citas</string>
+    <string name="home_logout">Cerrar sesión</string>
+    <string name="home_profile_cd">Perfil</string>
+
+    <!-- Login -->
+    <string name="login_title">Consulta+</string>
+    <string name="login_email_label">Correo electrónico</string>
+    <string name="login_password_label">Contraseña</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_register_button">Crear cuenta</string>
+
+    <!-- Citas -->
+    <string name="consultas_title">Mis citas</string>
+    <string name="consultas_remarcar">Reprogramar cita</string>
+    <string name="consultas_nova_data">Nueva fecha</string>
+    <string name="consultas_nova_hora">Nueva hora</string>
+
+    <!-- Reservar cita -->
+    <string name="marcar_title">Reservar cita</string>
+    <string name="marcar_back">Volver</string>
+    <string name="marcar_especialidade">Especialidad</string>
+    <string name="marcar_medico">Médico</string>
+    <string name="marcar_medico_placeholder">Elige primero la especialidad</string>
+    <string name="marcar_local">Lugar</string>
+    <string name="marcar_data_label">Fecha (dd/MM/aaaa)</string>
+    <string name="marcar_data_placeholder">Ej: 25/12/2025</string>
+    <string name="marcar_hora_label">Hora (HH:mm)</string>
+    <string name="marcar_hora_placeholder">Ej: 14:30</string>
+    <string name="marcar_confirmar">Confirmar cita</string>
+
+    <string name="marcar_erro_especialidade">Selecciona una especialidad</string>
+    <string name="marcar_erro_medico">Selecciona un médico</string>
+    <string name="marcar_erro_local">Selecciona el lugar de la cita</string>
+    <string name="marcar_erro_data">Introduce una fecha válida (dd/MM/aaaa)</string>
+    <string name="marcar_erro_hora">Introduce una hora válida (HH:mm)</string>
+
+    <string name="marcar_success_title">Cita reservada</string>
+    <string name="marcar_success_message">
+        Cita reservada con éxito.&#x0a;Puedes verla en &quot;Mis citas&quot;.
+    </string>
+    <string name="marcar_success_back">Volver al menú</string>
+
+    <!-- Perfil -->
+    <string name="profile_title">Perfil</string>
+    <string name="profile_account_title">Ajustes de la cuenta</string>
+    <string name="profile_section_account">Cuenta</string>
+    <string name="profile_section_appearance">Apariencia</string>
+    <string name="profile_section_notifications">Notificaciones</string>
+    <string name="profile_section_sensors">Sensores</string>
+    <string name="profile_logged_in">Usuario autenticado: %1$s</string>
+    <string name="profile_yes">Sí</string>
+    <string name="profile_no">No</string>
+    <string name="profile_dark_mode">Modo oscuro</string>
+    <string name="profile_dark_mode_desc">Cambiar entre tema claro y oscuro</string>
+    <string name="profile_notifications">Recibir notificaciones</string>
+    <string name="profile_notifications_desc">Alertas de citas y recordatorios</string>
+    <string name="profile_sensors">Usar sensores del dispositivo</string>
+    <string name="profile_sensors_desc">Ubicación, actividad, etc.</string>
+
+    <string name="profile_section_language">Idioma</string>
+    <string name="profile_language_label">Idioma de la aplicación</string>
+
+    <string name="lang_portuguese">Portugués</string>
+    <string name="lang_english">Inglés</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_german">Alemán</string>
+    <string name="lang_italian">Italiano</string>
+    <string name="lang_russian">Ruso</string>
+
+    <string name="role_title">Entrar como</string>
+    <string name="role_patient">Paciente</string>
+    <string name="role_doctor">Médico</string>
+    <string name="role_staff">Personal</string>
+
+    <!-- Médico -->
+    <string name="doctor_consultas_title">Citas del médico</string>
+    <string name="doctor_consultas_subtitle">
+        Lista de citas asociadas al médico. Solo puede verlas y cancelarlas.
+    </string>
+    <string name="doctor_cancel_title">Cancelar cita</string>
+    <string name="doctor_cancel_message">
+        ¿Seguro que quieres cancelar esta cita?
+    </string>
+    <string name="doctor_cancel_confirm_button">Sí, cancelar</string>
+    <string name="doctor_cancel_dismiss_button">No</string>
+
+    <!-- Staff -->
+    <string name="staff_title">Gestión del personal</string>
+    <string name="staff_description">
+        Área del personal para gestionar especialidades, médicos y pacientes.
+    </string>
+    <string name="staff_especialidades_title">Especialidades existentes</string>
+    <string name="staff_especialidades_add_label">Añadir nueva especialidad</string>
+    <string name="staff_especialidades_add_button">Añadir especialidad</string>
+    <string name="staff_medicos_title">Gestión de médicos</string>
+    <string name="staff_medicos_placeholder">
+        En esta fase, los médicos se gestionan manualmente. La funcionalidad completa se añadirá en la próxima entrega.
+    </string>
+    <string name="staff_pacientes_title">Gestión de pacientes</string>
+    <string name="staff_pacientes_placeholder">
+        En esta fase, los pacientes se crean a través de la app de paciente. La gestión avanzada se añadirá más adelante.
+    </string>
+</resources>

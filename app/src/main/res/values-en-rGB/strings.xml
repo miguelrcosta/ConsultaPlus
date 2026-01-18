@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Consulta+</string>
+
+    <!-- Common -->
+    <string name="common_back">Back</string>
+    <string name="common_confirm">Confirm</string>
+    <string name="common_cancel">Cancel</string>
+
+    <!-- Home -->
+    <string name="home_title">Consulta+</string>
+    <string name="home_welcome">Welcome to Consulta+</string>
+    <string name="home_book">Book appointment</string>
+    <string name="home_my_appointments">My appointments</string>
+    <string name="home_logout">Log out</string>
+    <string name="home_profile_cd">Profile</string>
+
+    <!-- Login -->
+    <string name="login_title">Consulta+</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_button">Sign in</string>
+    <string name="login_register_button">Create account</string>
+
+    <!-- Appointments -->
+    <string name="consultas_title">My appointments</string>
+    <string name="consultas_remarcar">Reschedule appointment</string>
+    <string name="consultas_nova_data">New date</string>
+    <string name="consultas_nova_hora">New time</string>
+
+    <!-- Book appointment -->
+    <string name="marcar_title">Book appointment</string>
+    <string name="marcar_back">Back</string>
+    <string name="marcar_especialidade">Speciality</string>
+    <string name="marcar_medico">Doctor</string>
+    <string name="marcar_medico_placeholder">Choose the speciality first</string>
+    <string name="marcar_local">Location</string>
+    <string name="marcar_data_label">Date (dd/MM/yyyy)</string>
+    <string name="marcar_data_placeholder">Eg: 25/12/2025</string>
+    <string name="marcar_hora_label">Time (HH:mm)</string>
+    <string name="marcar_hora_placeholder">Eg: 14:30</string>
+    <string name="marcar_confirmar">Confirm appointment</string>
+
+    <string name="marcar_erro_especialidade">Select a speciality</string>
+    <string name="marcar_erro_medico">Select a doctor</string>
+    <string name="marcar_erro_local">Select the appointment location</string>
+    <string name="marcar_erro_data">Enter a valid date (dd/MM/yyyy)</string>
+    <string name="marcar_erro_hora">Enter a valid time (HH:mm)</string>
+
+    <string name="marcar_success_title">Appointment booked</string>
+    <string name="marcar_success_message">
+        Appointment booked successfully.&#x0a;You can see it in &quot;My appointments&quot;.
+    </string>
+    <string name="marcar_success_back">Back to menu</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_account_title">Account settings</string>
+    <string name="profile_section_account">Account</string>
+    <string name="profile_section_appearance">Appearance</string>
+    <string name="profile_section_notifications">Notifications</string>
+    <string name="profile_section_sensors">Sensors</string>
+    <string name="profile_logged_in">User signed in: %1$s</string>
+    <string name="profile_yes">Yes</string>
+    <string name="profile_no">No</string>
+    <string name="profile_dark_mode">Dark mode</string>
+    <string name="profile_dark_mode_desc">Switch between light and dark theme</string>
+    <string name="profile_notifications">Receive notifications</string>
+    <string name="profile_notifications_desc">Appointment alerts and reminders</string>
+    <string name="profile_sensors">Use device sensors</string>
+    <string name="profile_sensors_desc">Location, activities, etc.</string>
+
+    <!-- Language picker -->
+    <string name="profile_section_language">Language</string>
+    <string name="profile_language_label">App language</string>
+
+    <string name="lang_portuguese">Portuguese</string>
+    <string name="lang_english">English</string>
+    <string name="lang_spanish">Spanish</string>
+    <string name="lang_german">German</string>
+    <string name="lang_italian">Italian</string>
+    <string name="lang_russian">Russian</string>
+
+    <!-- Role selection -->
+    <string name="role_title">Sign in as</string>
+    <string name="role_patient">Patient</string>
+    <string name="role_doctor">Doctor</string>
+    <string name="role_staff">Staff</string>
+</resources>

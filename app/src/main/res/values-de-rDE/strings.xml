@@ -1,0 +1,116 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Consulta+</string>
+
+    <!-- Allgemein -->
+    <string name="common_back">Zurück</string>
+    <string name="common_confirm">Bestätigen</string>
+    <string name="common_cancel">Abbrechen</string>
+
+    <!-- Startseite -->
+    <string name="home_title">Consulta+</string>
+    <string name="home_welcome">Willkommen bei Consulta+</string>
+    <string name="home_book">Termin buchen</string>
+    <string name="home_my_appointments">Meine Termine</string>
+    <string name="home_logout">Abmelden</string>
+    <string name="home_profile_cd">Profil</string>
+
+    <!-- Login -->
+    <string name="login_title">Consulta+</string>
+    <string name="login_email_label">E-Mail</string>
+    <string name="login_password_label">Passwort</string>
+    <string name="login_button">Anmelden</string>
+    <string name="login_register_button">Konto erstellen</string>
+
+    <!-- Termine -->
+    <string name="consultas_title">Meine Termine</string>
+    <string name="consultas_remarcar">Termin verschieben</string>
+    <string name="consultas_nova_data">Neues Datum</string>
+    <string name="consultas_nova_hora">Neue Uhrzeit</string>
+
+    <!-- Termin buchen -->
+    <string name="marcar_title">Termin buchen</string>
+    <string name="marcar_back">Zurück</string>
+    <string name="marcar_especialidade">Fachrichtung</string>
+    <string name="marcar_medico">Arzt</string>
+    <string name="marcar_medico_placeholder">Wähle zuerst die Fachrichtung</string>
+    <string name="marcar_local">Ort</string>
+    <string name="marcar_data_label">Datum (dd/MM/yyyy)</string>
+    <string name="marcar_data_placeholder">z.&#160;B.: 25/12/2025</string>
+    <string name="marcar_hora_label">Uhrzeit (HH:mm)</string>
+    <string name="marcar_hora_placeholder">z.&#160;B.: 14:30</string>
+    <string name="marcar_confirmar">Termin bestätigen</string>
+
+    <string name="marcar_erro_especialidade">Wähle eine Fachrichtung</string>
+    <string name="marcar_erro_medico">Wähle einen Arzt</string>
+    <string name="marcar_erro_local">Wähle den Terminort</string>
+    <string name="marcar_erro_data">Gib ein gültiges Datum ein (dd/MM/yyyy)</string>
+    <string name="marcar_erro_hora">Gib eine gültige Uhrzeit ein (HH:mm)</string>
+
+    <string name="marcar_success_title">Termin gebucht</string>
+    <string name="marcar_success_message">
+        Termin wurde erfolgreich gebucht.&#x0a;Du findest ihn unter &quot;Meine Termine&quot;.
+    </string>
+    <string name="marcar_success_back">Zurück zum Menü</string>
+
+    <!-- Profil -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_account_title">Kontoeinstellungen</string>
+    <string name="profile_section_account">Konto</string>
+    <string name="profile_section_appearance">Darstellung</string>
+    <string name="profile_section_notifications">Benachrichtigungen</string>
+    <string name="profile_section_sensors">Sensoren</string>
+    <string name="profile_logged_in">Angemeldeter Benutzer: %1$s</string>
+    <string name="profile_yes">Ja</string>
+    <string name="profile_no">Nein</string>
+    <string name="profile_dark_mode">Dunkles Design</string>
+    <string name="profile_dark_mode_desc">Zwischen hellem und dunklem Design wechseln</string>
+    <string name="profile_notifications">Benachrichtigungen erhalten</string>
+    <string name="profile_notifications_desc">Terminbenachrichtigungen und Erinnerungen</string>
+    <string name="profile_sensors">Gerätesensoren verwenden</string>
+    <string name="profile_sensors_desc">Standort, Aktivitäten usw.</string>
+
+    <string name="profile_section_language">Sprache</string>
+    <string name="profile_language_label">App-Sprache</string>
+
+    <string name="lang_portuguese">Portugiesisch</string>
+    <string name="lang_english">Englisch</string>
+    <string name="lang_spanish">Spanisch</string>
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_italian">Italienisch</string>
+    <string name="lang_russian">Russisch</string>
+
+    <string name="role_title">Anmelden als</string>
+    <string name="role_patient">Patient</string>
+    <string name="role_doctor">Arzt</string>
+    <string name="role_staff">Mitarbeiter</string>
+
+    <!-- Arzt -->
+    <string name="doctor_consultas_title">Arzttermine</string>
+    <string name="doctor_consultas_subtitle">
+        Liste der Termine des Arztes. Er kann sie nur ansehen und stornieren.
+    </string>
+    <string name="doctor_cancel_title">Termin stornieren</string>
+    <string name="doctor_cancel_message">
+        Sind Sie sicher, dass Sie diesen Termin stornieren möchten?
+    </string>
+    <string name="doctor_cancel_confirm_button">Ja, stornieren</string>
+    <string name="doctor_cancel_dismiss_button">Nein</string>
+
+    <!-- Staff / Verwaltung -->
+    <string name="staff_title">Mitarbeiterverwaltung</string>
+    <string name="staff_description">
+        Bereich für das Personal zur Verwaltung von Fachrichtungen, Ärzten und Patienten.
+    </string>
+    <string name="staff_especialidades_title">Vorhandene Fachrichtungen</string>
+    <string name="staff_especialidades_add_label">Neue Fachrichtung hinzufügen</string>
+    <string name="staff_especialidades_add_button">Fachrichtung hinzufügen</string>
+    <string name="staff_medicos_title">Ärzteverwaltung</string>
+    <string name="staff_medicos_placeholder">
+        In dieser Phase werden Ärzte manuell verwaltet. Die vollständige Funktionalität wird im nächsten Meilenstein hinzugefügt.
+    </string>
+    <string name="staff_pacientes_title">Patientenverwaltung</string>
+    <string name="staff_pacientes_placeholder">
+        In dieser Phase werden Patienten über die Patienten-App erstellt. Erweiterte Verwaltung folgt später.
+    </string>
+</resources>

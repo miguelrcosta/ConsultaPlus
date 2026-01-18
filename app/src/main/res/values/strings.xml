@@ -1,0 +1,137 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Consulta+</string>
+
+    <!-- Comuns -->
+    <string name="common_back">Voltar</string>
+    <string name="common_confirm">Confirmar</string>
+    <string name="common_cancel">Cancelar</string>
+
+    <!-- Home -->
+    <string name="home_title">Consulta+</string>
+    <string name="home_welcome">Bem-vindo ao Consulta+</string>
+    <string name="home_book">Marcar consulta</string>
+    <string name="home_my_appointments">Minhas consultas</string>
+    <string name="home_logout">Sair</string>
+    <string name="home_profile_cd">Perfil</string>
+
+    <!-- Login -->
+    <string name="login_title">Consulta+</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_password_label">Palavra-passe</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_register_button">Criar conta</string>
+
+    <!-- Consultas -->
+    <string name="consultas_title">Minhas Consultas</string>
+    <string name="consultas_remarcar">Remarcar consulta</string>
+    <string name="consultas_nova_data">Nova data</string>
+    <string name="consultas_nova_hora">Nova hora</string>
+
+    <!-- Marcar consulta -->
+    <string name="marcar_title">Marcar consulta</string>
+    <string name="marcar_back">Voltar</string>
+    <string name="marcar_especialidade">Especialidade</string>
+    <string name="marcar_medico">Médico</string>
+    <string name="marcar_medico_placeholder">Escolha primeiro a especialidade</string>
+    <string name="marcar_local">Local</string>
+    <string name="marcar_data_label">Data (dd/MM/aaaa)</string>
+    <string name="marcar_data_placeholder">Ex: 25/12/2025</string>
+    <string name="marcar_hora_label">Hora (HH:mm)</string>
+    <string name="marcar_hora_placeholder">Ex: 14:30</string>
+    <string name="marcar_confirmar">Confirmar consulta</string>
+
+    <string name="marcar_erro_especialidade">Seleccione uma especialidade</string>
+    <string name="marcar_erro_medico">Seleccione um médico</string>
+    <string name="marcar_erro_local">Seleccione o local da consulta</string>
+    <string name="marcar_erro_data">Introduza uma data válida (dd/MM/aaaa)</string>
+    <string name="marcar_erro_hora">Introduza uma hora válida (HH:mm)</string>
+
+    <string name="marcar_success_title">Consulta marcada</string>
+    <string name="marcar_success_message">
+        Consulta marcada com sucesso.&#x0a;Pode vê-la em &quot;Minhas consultas&quot;.
+    </string>
+    <string name="marcar_success_back">Voltar ao menu</string>
+
+    <!-- Perfil -->
+    <string name="profile_title">Perfil</string>
+    <string name="profile_account_title">Definições da conta</string>
+    <string name="profile_section_account">Conta</string>
+    <string name="profile_section_appearance">Aparência</string>
+    <string name="profile_section_notifications">Notificações</string>
+    <string name="profile_section_sensors">Sensores</string>
+    <string name="profile_logged_in">Utilizador autenticado: %1$s</string>
+    <string name="profile_yes">Sim</string>
+    <string name="profile_no">Não</string>
+    <string name="profile_dark_mode">Modo escuro</string>
+    <string name="profile_dark_mode_desc">Alternar entre tema claro e escuro</string>
+    <string name="profile_notifications">Receber notificações</string>
+    <string name="profile_notifications_desc">Alertas de consultas e lembretes</string>
+    <string name="profile_sensors">Usar sensores do dispositivo</string>
+    <string name="profile_sensors_desc">Localização, atividades, etc.</string>
+
+    <string name="profile_section_language">Idioma</string>
+    <string name="profile_language_label">Idioma da aplicação</string>
+
+    <string name="lang_portuguese">Português</string>
+    <string name="lang_english">Inglês</string>
+    <string name="lang_spanish">Espanhol</string>
+    <string name="lang_german">Alemão</string>
+    <string name="lang_italian">Italiano</string>
+    <string name="lang_russian">Russo</string>
+
+    <!-- Role selection -->
+    <string name="role_title">Entrar como</string>
+    <string name="role_patient">Paciente</string>
+    <string name="role_doctor">Médico</string>
+    <string name="role_staff">Staff</string>
+
+    <!-- Médico -->
+    <string name="doctor_consultas_title">Consultas do médico</string>
+    <string name="doctor_consultas_subtitle">
+        Lista de consultas associadas ao médico. Pode apenas visualizar e cancelar.
+    </string>
+    <string name="doctor_cancel_title">Cancelar consulta</string>
+    <string name="doctor_cancel_message">
+        Tem a certeza que pretende cancelar esta consulta?
+    </string>
+    <string name="doctor_cancel_confirm_button">Sim, cancelar</string>
+    <string name="doctor_cancel_dismiss_button">Não</string>
+
+    <!-- Staff -->
+    <string name="staff_title">Gestão de staff</string>
+    <string name="staff_description">
+        Área do staff para gerir especialidades, médicos e pacientes.
+    </string>
+    <string name="staff_especialidades_title">Especialidades existentes</string>
+    <string name="staff_especialidades_add_label">Adicionar nova especialidade</string>
+    <string name="staff_especialidades_add_button">Adicionar especialidade</string>
+    <string name="staff_medicos_title">Gestão de médicos</string>
+    <string name="staff_medicos_placeholder">
+        Nesta fase, os médicos são geridos manualmente. Funcionalidade completa será adicionada na próxima entrega.
+    </string>
+    <string name="staff_pacientes_title">Gestão de pacientes</string>
+    <string name="staff_pacientes_placeholder">
+        Nesta fase, os pacientes são criados através da app de paciente. Gestão avançada será adicionada mais tarde.
+    </string>
+
+    <!-- Login extra -->
+    <string name="login_forgot_password">Esqueci-me da palavra-passe</string>
+
+    <!-- Forgot password -->
+    <string name="forgot_password_title">Recuperar palavra-passe</string>
+    <string name="forgot_password_description">
+        Introduza o email associado à sua conta. Será enviado um email com instruções para redefinir a palavra-passe.
+    </string>
+    <string name="forgot_password_button">Enviar email de recuperação</string>
+    <string name="forgot_password_error_email">Introduza um email válido.</string>
+    <string name="forgot_password_success_title">Email enviado</string>
+    <string name="forgot_password_success_message">
+        Se existir uma conta com esse email, receberá uma mensagem com instruções para redefinir a palavra-passe.
+    </string>
+    <string name="forgot_password_generic_error">Não foi possível enviar o email de recuperação.</string>
+
+    <string name="profile_section_contacts">Contactos úteis</string>
+    <string name="profile_call_health_line">Ligar Linha Saúde 24</string>
+
+</resources>
